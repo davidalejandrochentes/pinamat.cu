@@ -3,48 +3,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog — PINARMAT</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            'canvas': '#F6F7F4',
-            'paper': '#FFFFFF',
-            'stone-soft': '#ECEEE8',
-            'pine-deep': '#0E2419',
-            'pine-rich': '#15472E',
-            'pine-bright': '#217A4B',
-            'terracotta': '#B84B10',
-            'terracotta-hover': '#9B3D0A',
-            'ochre-soft': '#FDF0E6',
-            'ink': '#121815',
-            'ink-muted': '#4D5952',
-            'hairline': '#D8DDD6',
-          },
-          fontFamily: {
-            'display': ['"Outfit"', 'sans-serif'],
-            'body': ['"Plus Jakarta Sans"', 'sans-serif'],
-            'mono': ['"JetBrains Mono"', 'monospace'],
-          },
-          borderRadius: {
-            'sm': '8px',
-            'md': '14px',
-            'lg': '20px',
-            'xl': '28px',
-            'full': '9999px',
-          }
-        }
-      }
-    };
-  </script>
+  <script src="static/js/tailwind-config.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>
-    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
-    [hidden] { display: none !important; }
-  </style>
+  <link rel="stylesheet" href="static/css/styles.css">
 </head>
 <body class="bg-canvas text-ink font-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -283,28 +247,7 @@
 
   </div>
 
-  <script>
-    (function () {
-      const buttons = Array.from(document.querySelectorAll('.blog-filter'));
-      const cards = Array.from(document.querySelectorAll('.blog-card'));
-
-      buttons.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const topic = btn.dataset.topic;
-          buttons.forEach((b) => {
-            const active = b === btn;
-            b.setAttribute('aria-pressed', active ? 'true' : 'false');
-            b.className = active
-              ? 'blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-terracotta text-paper transition-colors'
-              : 'blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-pine-rich text-paper/85 hover:text-paper border border-paper/15 transition-colors';
-          });
-          cards.forEach((card) => {
-            card.hidden = topic !== 'all' && card.dataset.topic !== topic;
-          });
-        });
-      });
-    })();
-  </script>
+  <script src="static/js/blog.js"></script>
 
 
 </body></html>
