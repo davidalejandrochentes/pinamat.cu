@@ -160,11 +160,11 @@
         '<p class="text-[15px] text-ink leading-relaxed">' + data.tip + '</p>' +
       '</div>' +
       '<div class="pt-6 mt-2 border-t border-hairline flex flex-wrap items-center justify-between gap-4">' +
-        '<a href="blog.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-soft text-ink text-[14px] font-semibold hover:bg-hairline transition-colors">' +
+        '<a href="../blog.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-soft text-ink text-[14px] font-semibold hover:bg-hairline transition-colors">' +
           '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>' +
           '<span>Todos los artículos</span>' +
         '</a>' +
-        '<a href="catalogo.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-pine-rich text-paper text-[14px] font-semibold hover:bg-pine-deep transition-colors">' +
+        '<a href="../catalogo.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-pine-rich text-paper text-[14px] font-semibold hover:bg-pine-deep transition-colors">' +
           '<span>Ver catálogo de productos</span>' +
           '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>' +
         '</a>' +

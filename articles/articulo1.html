@@ -3,19 +3,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Artículo del Blog — PINARMAT</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script src="static/js/tailwind-config.js"></script>
+  <script src="../static/js/tailwind-config.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/styles.css">
+  <link rel="stylesheet" href="../static/css/styles.css">
 </head>
 <body class="bg-canvas text-ink font-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- Navbar compartido -->
     <div id="navbar-container"></div>
-    <script src="components/navbar.js"></script>
+    <script src="../components/navbar.js"></script>
 
     <!-- Main Content -->
     <main class="flex-1">
@@ -24,7 +24,7 @@
       <section class="bg-pine-deep text-paper pt-12 pb-20 border-b border-pine-rich">
         <div class="max-w-5xl mx-auto px-8 flex flex-col gap-6">
           <div class="flex flex-wrap items-center justify-between gap-4">
-            <a href="blog.html" class="inline-flex items-center gap-2 text-[14px] font-semibold text-ochre-soft hover:text-paper transition-colors">
+            <a href="../blog.html" class="inline-flex items-center gap-2 text-[14px] font-semibold text-ochre-soft hover:text-paper transition-colors">
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
               <span>Volver al blog</span>
             </a>
@@ -85,11 +85,11 @@
             </p>
 
             <div class="pt-6 mt-2 border-t border-hairline flex flex-wrap items-center justify-between gap-4">
-              <a href="blog.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-soft text-ink text-[14px] font-semibold hover:bg-hairline transition-colors">
+              <a href="../blog.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-stone-soft text-ink text-[14px] font-semibold hover:bg-hairline transition-colors">
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
                 <span>Todos los artículos</span>
               </a>
-              <a href="catalogo.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-pine-rich text-paper text-[14px] font-semibold hover:bg-pine-deep transition-colors">
+              <a href="../catalogo.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-pine-rich text-paper text-[14px] font-semibold hover:bg-pine-deep transition-colors">
                 <span>Ver catálogo de productos</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
@@ -104,7 +104,7 @@
               <p class="text-[14px] text-paper/80 leading-relaxed">
                 Comuníquese con nuestro departamento comercial en Pinar del Río para confirmar disponibilidad, formatos y despacho sin registro previo.
               </p>
-              <a href="contacto.html#contacto" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors">
+              <a href="../contacto.html#contacto" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors">
                 <span>Contactar ventas</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
@@ -114,25 +114,25 @@
               <h3 class="font-display text-[18px] font-bold text-ink">Más artículos del blog</h3>
               <ul id="related-list" class="flex flex-col divide-y divide-hairline">
                 <li class="py-3 first:pt-0">
-                  <a href="Articuloblog.html?articulo=granulometria-aridos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=granulometria-aridos" class="group flex flex-col gap-1">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Granulometría de áridos: qué mezcla usar según el tipo de hormigón</span>
                   </a>
                 </li>
                 <li class="py-3">
-                  <a href="Articuloblog.html?articulo=morteros-secos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=morteros-secos" class="group flex flex-col gap-1">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Ventajas de los morteros secos premezclados frente al preparado manual</span>
                   </a>
                 </li>
                 <li class="py-3">
-                  <a href="Articuloblog.html?articulo=economia-circular" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=economia-circular" class="group flex flex-col gap-1">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Sostenibilidad</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Aprovechamiento de polvo remolido y economía circular en planta</span>
                   </a>
                 </li>
                 <li class="py-3 last:pb-0">
-                  <a href="Articuloblog.html?articulo=pisos-hidraulicos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=pisos-hidraulicos" class="group flex flex-col gap-1">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Instalación y cuidado de losetas hidráulicas y baldosas pulidas</span>
                   </a>
@@ -148,11 +148,11 @@
 
     <!-- Footer compartido -->
     <div id="footer-container"></div>
-    <script src="components/footer.js"></script>
+    <script src="../components/footer.js"></script>
 
   </div
 
-  <script src="static/js/articulo.js"></script>
+  <script src="../static/js/articulo.js"></script>
 
 
 </body></html>

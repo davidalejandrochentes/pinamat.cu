@@ -5,6 +5,9 @@
 (function () {
   'use strict';
 
+  // Prefijo para páginas en subcarpetas (ej. articles/)
+  const BASE = window.location.pathname.includes('/articles/') ? '../' : '';
+
   function renderFooter() {
     const container = document.getElementById('footer-container');
     if (!container) return;
@@ -23,12 +26,12 @@
           <div class="flex flex-col gap-3">
             <h3 class="font-display text-[16px] font-bold">Navegación</h3>
             <ul class="flex flex-col gap-2 text-[13px] text-paper/80">
-              <li><a href="index.html" class="hover:text-terracotta transition-colors">Inicio</a></li>
-              <li><a href="catalogo.html" class="hover:text-terracotta transition-colors">Catálogo de Productos</a></li>
-              <li><a href="servicios.html" class="hover:text-terracotta transition-colors">Servicios y Alquiler</a></li>
-              <li><a href="industria.html" class="hover:text-terracotta transition-colors">Nuestra Industria</a></li>
-              <li><a href="blog.html" class="hover:text-terracotta transition-colors">Blog</a></li>
-              <li><a href="contacto.html" class="hover:text-terracotta transition-colors">Acerca de y Contacto</a></li>
+              <li><a href="${BASE}index.html" class="hover:text-terracotta transition-colors">Inicio</a></li>
+              <li><a href="${BASE}catalogo.html" class="hover:text-terracotta transition-colors">Catálogo de Productos</a></li>
+              <li><a href="${BASE}servicios.html" class="hover:text-terracotta transition-colors">Servicios y Alquiler</a></li>
+              <li><a href="${BASE}industria.html" class="hover:text-terracotta transition-colors">Nuestra Industria</a></li>
+              <li><a href="${BASE}blog.html" class="hover:text-terracotta transition-colors">Blog</a></li>
+              <li><a href="${BASE}contacto.html" class="hover:text-terracotta transition-colors">Acerca de y Contacto</a></li>
             </ul>
           </div>
 

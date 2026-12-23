@@ -6,6 +6,9 @@
 (function () {
   'use strict';
 
+  // Prefijo para páginas en subcarpetas (ej. articles/)
+  const BASE = window.location.pathname.includes('/articles/') ? '../' : '';
+
   const pages = [
     { href: 'index.html', label: 'Inicio', key: 'inicio' },
     { href: 'catalogo.html', label: 'Productos', key: 'productos' },
@@ -19,7 +22,8 @@
     const path = window.location.pathname;
     const filename = path.split('/').pop() || 'index.html';
     const page = pages.find(p => p.href === filename);
-    return page ? page.key : 'inicio';
+    if (page) return page.key;
+    return filename.startsWith('articulo') ? 'blog' : 'inicio';
   }
 
   function renderNavbar() {
@@ -35,7 +39,7 @@
         : 'text-ink-muted hover:text-ink transition-colors';
       const ariaCurrent = isActive ? ' aria-current="page"' : '';
 
-      return `<a href="${page.href}" class="${activeClass}"${ariaCurrent}>${page.label}</a>`;
+      return `<a href="${BASE}${page.href}" class="${activeClass}"${ariaCurrent}>${page.label}</a>`;
     }).join('');
 
     const html = `
@@ -65,7 +69,7 @@
       <!-- Modern Sticky Header -->
       <header class="sticky top-0 z-30 bg-paper/95 backdrop-blur-md border-b border-hairline">
         <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-8">
-          <a href="index.html" class="flex items-center gap-3">
+          <a href="${BASE}index.html" class="flex items-center gap-3">
             <div class="w-11 h-11 rounded-md bg-pine-rich flex items-center justify-center text-paper shadow-sm">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                 <path d="M3 20H21V17H3V20ZM5 15H11V9H5V15ZM13 15H19V5H13V15Z" fill="currentColor"></path>
@@ -82,7 +86,7 @@
           </nav>
 
           <div class="flex items-center gap-3">
-            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shadow-sm">
+            <a href="${BASE}contacto.html#contacto" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shadow-sm">
               <span>Contactar ventas</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
             </a>
