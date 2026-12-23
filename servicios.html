@@ -49,61 +49,9 @@
 <body class="bg-canvas text-ink font-body antialiased">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- Top Institutional Strip -->
-    <div class="bg-pine-deep text-paper py-2 px-8 border-b border-pine-rich">
-      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 text-[13px]">
-        <div class="flex items-center gap-6">
-          <span class="font-mono tabular-nums opacity-90">RNSW: N-000142 · Tomo I · Folio 045</span>
-          <span class="hidden md:inline-flex items-center gap-1.5 opacity-85">
-            <span class="material-symbols-outlined text-[16px] text-ochre-soft" aria-hidden="true">location_on</span>
-            Pinar del Río, Cuba
-          </span>
-        </div>
-        <div class="flex items-center gap-6">
-          <a href="tel:+5348752410" class="inline-flex items-center gap-1.5 font-mono tabular-nums hover:text-ochre-soft transition-colors">
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
-            +53 48 752410
-          </a>
-          <a href="mailto:atencion@pinarmat.cu" class="hidden sm:inline-flex items-center gap-1.5 hover:text-ochre-soft transition-colors">
-            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mail</span>
-            atencion@pinarmat.cu
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Modern Sticky Header -->
-    <header class="sticky top-0 z-30 bg-paper/95 backdrop-blur-md border-b border-hairline">
-      <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between gap-8">
-        <a href="../inicio-moderna/InicioModerna.html" class="flex items-center gap-3">
-          <div class="w-11 h-11 rounded-md bg-pine-rich flex items-center justify-center text-paper shadow-sm">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 20H21V17H3V20ZM5 15H11V9H5V15ZM13 15H19V5H13V15Z" fill="currentColor"></path>
-            </svg>
-          </div>
-          <div class="flex flex-col">
-            <span class="font-display text-[22px] font-bold tracking-tight text-ink leading-none">PINARMAT</span>
-            <span class="text-[12px] font-medium text-ink-muted mt-0.5">Materiales de Construcción</span>
-          </div>
-        </a>
-
-        <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-8 text-[15px] font-semibold">
-          <a href="../inicio-moderna/InicioModerna.html" class="text-ink-muted hover:text-ink transition-colors">Inicio</a>
-          <a href="../catalogo-productos/CatalogoProductos.html" class="text-ink-muted hover:text-ink transition-colors">Productos</a>
-          <a href="ServiciosAlquiler.html" aria-current="page" class="text-pine-rich border-b-2 border-terracotta pb-1">Servicios</a>
-          <a href="../nuestra-industria/NuestraIndustria.html" class="text-ink-muted hover:text-ink transition-colors">Industria</a>
-          <a href="../blog/Blog.html" class="text-ink-muted hover:text-ink transition-colors">Blog</a>
-          <a href="../acerca-contacto/AcercaContacto.html" class="text-ink-muted hover:text-ink transition-colors">Contacto</a>
-        </nav>
-
-        <div class="flex items-center gap-3">
-          <a href="../acerca-contacto/AcercaContacto.html#contacto" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shadow-sm">
-            <span>Contactar ventas</span>
-            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-          </a>
-        </div>
-      </div>
-    </header>
+    <!-- Navbar compartido -->
+    <div id="navbar-container"></div>
+    <script src="components/navbar.js"></script>
 
     <!-- Main Content -->
     <main class="flex-1">
@@ -217,7 +165,7 @@
               <h2 class="font-display text-[22px] font-bold text-ink">Coordinación de servicios y contratos</h2>
               <p class="text-[15px] text-ink-muted">Comuníquese con nuestro departamento comercial para verificar disponibilidad de flota y tarifas vigentes.</p>
             </div>
-            <a href="../acerca-contacto/AcercaContacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-sm">
+            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-sm">
               <span>Solicitar contratación</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
             </a>
@@ -227,52 +175,11 @@
 
     </main>
 
-    <!-- Corporate Footer -->
-    <footer class="bg-pine-deep text-paper py-16 border-t border-pine-rich">
-      <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-        <div class="flex flex-col gap-3">
-          <span class="font-display text-[22px] font-bold">PINARMAT</span>
-          <p class="text-[13px] text-paper/75 leading-relaxed">
-            Empresa de Materiales de Construcción de Pinar del Río. Producción y comercialización de materias primas, materiales y productos para la construcción.
-          </p>
-        </div>
+    <!-- Footer compartido -->
+    <div id="footer-container"></div>
+    <script src="components/footer.js"></script>
 
-        <div class="flex flex-col gap-3">
-          <h3 class="font-display text-[16px] font-bold">Navegación</h3>
-          <ul class="flex flex-col gap-2 text-[13px] text-paper/80">
-            <li><a href="../inicio-moderna/InicioModerna.html" class="hover:text-ochre-soft transition-colors">Inicio</a></li>
-            <li><a href="../catalogo-productos/CatalogoProductos.html" class="hover:text-ochre-soft transition-colors">Catálogo de Productos</a></li>
-            <li><a href="ServiciosAlquiler.html" class="hover:text-ochre-soft transition-colors">Servicios y Alquiler</a></li>
-            <li><a href="../acerca-contacto/AcercaContacto.html" class="hover:text-ochre-soft transition-colors">Acerca de y Contacto</a></li>
-          </ul>
-        </div>
-
-        <div class="flex flex-col gap-3">
-          <h3 class="font-display text-[16px] font-bold">Información de contacto</h3>
-          <ul class="flex flex-col gap-2 text-[13px] text-paper/80">
-            <li>Carretera a Viñales Km 4, Reparto Hermanos Cruz, Pinar del Río, Cuba</li>
-            <li class="font-mono tabular-nums">+53 48 752410</li>
-            <li>atencion@pinarmat.cu</li>
-          </ul>
-        </div>
-
-        <div class="flex flex-col gap-3">
-          <h3 class="font-display text-[16px] font-bold">Enlaces útiles</h3>
-          <ul class="flex flex-col gap-2 text-[13px] text-paper/80">
-            <li><a href="#" class="hover:text-ochre-soft transition-colors">Ministerio de la Construcción</a></li>
-            <li><a href="#" class="hover:text-ochre-soft transition-colors">OSDE GEICON</a></li>
-            <li><a href="#" class="hover:text-ochre-soft transition-colors">Portal del Ciudadano Pinar del Río</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="max-w-7xl mx-auto px-8 mt-12 pt-6 border-t border-paper/15 flex flex-wrap items-center justify-between gap-4 text-[12px] text-paper/65">
-        <span>Copyright © 2026 — PINARMAT Pinar del Río</span>
-        <span>Consulta informativa y contratación directa · Sin tienda virtual ni registro</span>
-      </div>
-    </footer>
-
-  </div>
+  </div
 
 
 </body></html>
