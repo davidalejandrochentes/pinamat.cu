@@ -96,20 +96,21 @@
           </nav>
 
           <div class="flex items-center gap-3">
-            <!-- Menú móvil: solo visible en tableta y menor -->
-            <button
-              id="mobile-menu-button"
-              class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md text-ink hover:bg-stone-soft transition-colors"
-              aria-controls="mobile-menu"
-              aria-expanded="false"
-              aria-label="Abrir menú de navegación"
-            >
-              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
-            </button>
-            <a href="${BASE}contacto.html#contacto" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shadow-sm">
-              <span>Contactar ventas</span>
-              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-            </a>
+          <!-- Menú móvil: solo visible en tableta y menor -->
+          <button
+            id="mobile-menu-button"
+            class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-md text-ink hover:bg-stone-soft transition-colors"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Abrir menú de navegación"
+          >
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+          </button>
+          <!-- Contactar ventas solo fuera del menú en escritorio; en móvil/tableta vive dentro del panel -->
+          <a href="${BASE}contacto.html#contacto" class="hidden lg:inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shadow-sm">
+            <span>Contactar ventas</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
           </div>
         </div>
       </header>
@@ -120,7 +121,14 @@
         class="mobile-panel fixed inset-x-0 top-20 bg-paper border-b border-hairline shadow-2xl z-[50] lg:hidden"
       >
         <div class="px-6 pb-6">
-          <nav class="flex flex-col gap-1" aria-label="Menú móvil">
+          <button
+            id="mobile-menu-close"
+            class="absolute right-6 top-6 w-8 h-8 rounded-md text-ink hover:bg-stone-soft transition-colors"
+            aria-label="Cerrar menú"
+          >
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">close</span>
+          </button>
+          <nav class="flex flex-col gap-1 pt-1" aria-label="Menú móvil">
             ${mobileLinks}
           </nav>
           <div class="mt-6 pt-6 border-t border-hairline">
@@ -153,15 +161,23 @@
       btn.setAttribute('aria-expanded', 'true');
       panel.classList.add('open');
       document.body.style.overflow = 'hidden';
+      if (icon) icon.textContent = 'close';
     }
 
     function close() {
       btn.setAttribute('aria-expanded', 'false');
       panel.classList.remove('open');
       document.body.style.overflow = '';
+      if (icon) icon.textContent = 'menu';
     }
 
+    const icon = btn.querySelector('#mobile-menu-icon');
+
     btn.addEventListener('click', () => (isOpen() ? close() : open()));
+
+    // Cerrar con el botón X dentro del panel
+    const closeBtn = document.getElementById('mobile-menu-close');
+    if (closeBtn) closeBtn.addEventListener('click', close);
 
     // Cerrar al hacer clic en cualquier enlace del panel
     panel.querySelectorAll('a').forEach(link => {
