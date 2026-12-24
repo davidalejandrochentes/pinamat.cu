@@ -14,3 +14,37 @@
 [hidden] {
   display: none !important;
 }
+
+/* Animaciones del sitio */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Panel desplegable del menú móvil (controlado por navbar.js) */
+.mobile-panel {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+.mobile-panel.open {
+  max-height: 80vh;
+  opacity: 1;
+}
