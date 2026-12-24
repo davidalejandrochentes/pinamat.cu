@@ -49,12 +49,12 @@
       <!-- Cover Image -->
       <div class="max-w-5xl mx-auto px-8 -mt-10">
         <div class="rounded-xl overflow-hidden border border-hairline bg-paper shadow-lg">
-          <img id="art-image" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Bloques españoles de hormigón en planta de PINARMAT" class="w-full h-80 lg:h-[420px] object-cover">
+          <img id="art-image" src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Bloques españoles de hormigón en planta de PINARMAT" class="w-full h-80 lg:h-[420px] object-cover" data-fade-in loading="lazy">
         </div>
       </div>
 
       <!-- Reading Body + Sidebar -->
-      <section class="py-14">
+      <section data-scroll class="py-14">
         <div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
 
           <!-- Article Content -->
@@ -105,7 +105,7 @@
               <p class="text-[14px] text-paper/80 leading-relaxed">
                 Comuníquese con nuestro departamento comercial en Pinar del Río para confirmar disponibilidad, formatos y despacho sin registro previo.
               </p>
-              <a href="../contacto.html#contacto" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors">
+              <a href="../contacto.html#contacto" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors btn-lift">
                 <span>Contactar ventas</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
@@ -115,25 +115,25 @@
               <h3 class="font-display text-[18px] font-bold text-ink">Más artículos del blog</h3>
               <ul id="related-list" class="flex flex-col divide-y divide-hairline">
                 <li class="py-3 first:pt-0">
-                  <a href="articulo1.html?articulo=granulometria-aridos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=granulometria-aridos" class="group flex flex-col gap-1 card-lift">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Granulometría de áridos: qué mezcla usar según el tipo de hormigón</span>
                   </a>
                 </li>
                 <li class="py-3">
-                  <a href="articulo1.html?articulo=morteros-secos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=morteros-secos" class="group flex flex-col gap-1 card-lift">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Ventajas de los morteros secos premezclados frente al preparado manual</span>
                   </a>
                 </li>
                 <li class="py-3">
-                  <a href="articulo1.html?articulo=economia-circular" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=economia-circular" class="group flex flex-col gap-1 card-lift">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Sostenibilidad</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Aprovechamiento de polvo remolido y economía circular en planta</span>
                   </a>
                 </li>
                 <li class="py-3 last:pb-0">
-                  <a href="articulo1.html?articulo=pisos-hidraulicos" class="group flex flex-col gap-1">
+                  <a href="articulo1.html?articulo=pisos-hidraulicos" class="group flex flex-col gap-1 card-lift">
                     <span class="font-mono text-[11px] text-terracotta uppercase font-semibold">Guías técnicas</span>
                     <span class="text-[14px] font-semibold text-ink group-hover:text-pine-rich transition-colors">Instalación y cuidado de losetas hidráulicas y baldosas pulidas</span>
                   </a>
@@ -156,4 +156,5 @@
   <script src="../static/js/articulo.js"></script>
 
 
+<script src="../static/js/scroll-animations.js"></script>
 </body></html>

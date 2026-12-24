@@ -34,7 +34,7 @@
 
           <!-- Interactive Category Filter Chips -->
           <div class="flex flex-wrap items-center gap-2.5" role="group" aria-label="Filtrar artículos por tema">
-            <button type="button" data-topic="all" aria-pressed="true" class="blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-terracotta text-paper transition-colors">Todos (6)</button>
+            <button type="button" data-topic="all" aria-pressed="true" class="blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-terracotta text-paper transition-colors btn-lift">Todos (6)</button>
             <button type="button" data-topic="guias" aria-pressed="false" class="blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-pine-rich text-paper/85 hover:text-paper border border-paper/15 transition-colors">Guías técnicas</button>
             <button type="button" data-topic="innovacion" aria-pressed="false" class="blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-pine-rich text-paper/85 hover:text-paper border border-paper/15 transition-colors">Innovación</button>
             <button type="button" data-topic="sostenibilidad" aria-pressed="false" class="blog-filter px-4 py-2 rounded-full text-[13px] font-semibold bg-pine-rich text-paper/85 hover:text-paper border border-paper/15 transition-colors">Sostenibilidad</button>
@@ -44,13 +44,13 @@
       </section>
 
       <!-- Articles Grid -->
-      <section id="articulos" class="py-10">
+      <section data-scroll id="articulos" class="py-10">
         <div class="max-w-7xl mx-auto px-8">
           <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
             <!-- Post 1 -->
-            <a href="articles/articulo1.html?articulo=granulometria-aridos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Gravel_03375C.JPG" alt="Áridos clasificados en cantera" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=granulometria-aridos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Gravel_03375C.JPG" alt="Áridos clasificados en cantera" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -72,8 +72,8 @@
             </a>
 
             <!-- Post 2 -->
-            <a href="articles/articulo1.html?articulo=morteros-secos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Morteros secos y carpintería" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=morteros-secos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Morteros secos y carpintería" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -95,8 +95,8 @@
             </a>
 
             <!-- Post 3 -->
-            <a href="articles/articulo1.html?articulo=recuperacion-molinos" data-topic="innovacion" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/F%C3%A1brica_de_cemento_Viacha_SOBOCE.jpg" alt="Planta industrial PINARMAT" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=recuperacion-molinos" data-topic="innovacion" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/F%C3%A1brica_de_cemento_Viacha_SOBOCE.jpg" alt="Planta industrial PINARMAT" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -118,8 +118,8 @@
             </a>
 
             <!-- Post 4 -->
-            <a href="articles/articulo1.html?articulo=economia-circular" data-topic="sostenibilidad" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Terrazzo-normal.jpg" alt="Piezas de terrazo y adoquines" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=economia-circular" data-topic="sostenibilidad" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Terrazzo-normal.jpg" alt="Piezas de terrazo y adoquines" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -141,8 +141,8 @@
             </a>
 
             <!-- Post 5 -->
-            <a href="articles/articulo1.html?articulo=pisos-hidraulicos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Baldosas_hidr%C3%A1ulicas_en_ba%C3%B1os_01.jpg" alt="Pisos hidráulicos y baldosas" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=pisos-hidraulicos" data-topic="guias" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Baldosas_hidr%C3%A1ulicas_en_ba%C3%B1os_01.jpg" alt="Pisos hidráulicos y baldosas" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -164,8 +164,8 @@
             </a>
 
             <!-- Post 6 -->
-            <a href="articles/articulo1.html?articulo=logistica-provincial" data-topic="actualidad" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Excavadora.jpg" alt="Maquinaria pesada y transporte" class="w-full h-48 object-cover">
+            <a href="articles/articulo1.html?articulo=logistica-provincial" data-topic="actualidad" class="blog-card group bg-paper border border-hairline rounded-xl overflow-hidden shadow-sm hover:border-pine-rich hover:shadow-md transition-all flex flex-col card-lift">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Excavadora.jpg" alt="Maquinaria pesada y transporte" class="w-full h-48 object-cover" data-fade-in loading="lazy">
               <div class="p-6 flex-1 flex flex-col justify-between gap-4">
                 <div class="flex flex-col gap-2.5">
                   <div class="flex items-center justify-between text-[12px] font-mono">
@@ -191,14 +191,14 @@
       </section>
 
       <!-- CTA Band -->
-      <section class="py-14">
+      <section data-scroll class="py-14">
         <div class="max-w-7xl mx-auto px-8">
           <div class="bg-stone-soft border border-hairline rounded-xl p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
             <div class="flex flex-col gap-1">
               <h2 class="font-display text-[22px] font-bold text-ink">¿Tiene dudas técnicas sobre algún material en obra?</h2>
               <p class="text-[15px] text-ink-muted">Nuestro equipo comercial y de calidad le asesora directamente sin registro previo.</p>
             </div>
-            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-sm">
+            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-sm btn-lift">
               <span>Consultar asesoría</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
             </a>
@@ -217,4 +217,5 @@
   <script src="static/js/blog.js"></script>
 
 
+<script src="static/js/scroll-animations.js"></script>
 </body></html>

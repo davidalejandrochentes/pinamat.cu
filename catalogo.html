@@ -33,7 +33,7 @@
           </div>
 
           <div class="flex flex-wrap items-center gap-2.5" role="group" aria-label="Filtrar por línea de producto">
-            <button data-filter="all" aria-pressed="true" type="button" class="filter-chip inline-flex items-center px-5 py-2.5 rounded-full bg-terracotta text-paper text-[13px] font-semibold transition-colors">
+            <button data-filter="all" aria-pressed="true" type="button" class="filter-chip inline-flex items-center px-5 py-2.5 rounded-full bg-terracotta text-paper text-[13px] font-semibold transition-colors btn-lift">
               Todos (6)
             </button>
             <button data-filter="aridos" aria-pressed="false" type="button" class="filter-chip inline-flex items-center px-5 py-2.5 rounded-full bg-paper/10 text-paper border border-paper/20 text-[13px] font-semibold hover:bg-paper/20 transition-colors">
@@ -59,13 +59,13 @@
       </section>
 
       <!-- Detailed Product Lines -->
-      <section class="py-16">
+      <section data-scroll class="py-16">
         <div class="max-w-7xl mx-auto px-8 flex flex-col gap-8">
 
           <!-- 1. Áridos -->
           <article id="aridos" data-category="aridos" class="product-section grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-paper border border-hairline rounded-xl p-8 shadow-sm">
             <div class="lg:col-span-5">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Gravel_03375C.JPG" alt="Áridos triturados y arenas de construcción" class="w-full h-64 object-cover rounded-lg">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Gravel_03375C.JPG" alt="Áridos triturados y arenas de construcción" class="w-full h-64 object-cover rounded-lg" data-fade-in loading="lazy">
             </div>
             <div class="lg:col-span-7 flex flex-col gap-4">
               <div class="flex flex-wrap items-center justify-between gap-3">
@@ -92,7 +92,7 @@
           <!-- 2. Elementos de Pared -->
           <article id="pared" data-category="pared" class="product-section grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-paper border border-hairline rounded-xl p-8 shadow-sm">
             <div class="lg:col-span-5">
-              <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Bloques españoles y celosías" class="w-full h-64 object-cover rounded-lg">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Bloques españoles y celosías" class="w-full h-64 object-cover rounded-lg" data-fade-in loading="lazy">
             </div>
             <div class="lg:col-span-7 flex flex-col gap-4">
               <div class="flex flex-wrap items-center justify-between gap-3">
@@ -119,7 +119,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <article id="piso" data-category="piso" class="product-section flex flex-col justify-between gap-5 bg-paper border border-hairline rounded-xl p-8 shadow-sm">
               <div class="flex flex-col gap-4">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Baldosas_hidr%C3%A1ulicas_en_ba%C3%B1os_01.jpg" alt="Baldosas pulidas y losetas hidráulicas" class="w-full h-56 object-cover rounded-lg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Baldosas_hidr%C3%A1ulicas_en_ba%C3%B1os_01.jpg" alt="Baldosas pulidas y losetas hidráulicas" class="w-full h-56 object-cover rounded-lg" data-fade-in loading="lazy">
                 <div class="flex items-center justify-between gap-3">
                   <h2 class="font-display text-[26px] font-bold text-ink">Elementos de Piso</h2>
                   <span class="font-mono text-[12px] text-terracotta font-semibold">Arena y cemento</span>
@@ -137,7 +137,7 @@
 
             <article id="terrazos" data-category="terrazos" class="product-section flex flex-col justify-between gap-5 bg-paper border border-hairline rounded-xl p-8 shadow-sm">
               <div class="flex flex-col gap-4">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Terrazzo-normal.jpg" alt="Losas de terrazo hexagonales, 50x50cm y balaustres" class="w-full h-56 object-cover rounded-lg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Terrazzo-normal.jpg" alt="Losas de terrazo hexagonales, 50x50cm y balaustres" class="w-full h-56 object-cover rounded-lg" data-fade-in loading="lazy">
                 <div class="flex items-center justify-between gap-3">
                   <h2 class="font-display text-[26px] font-bold text-ink">Terrazos</h2>
                   <span class="font-mono text-[12px] text-terracotta font-semibold tabular-nums">50×50 · 35×35 cm</span>
@@ -160,7 +160,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <article id="morteros" data-category="morteros" class="product-section flex flex-col justify-between gap-5 bg-paper border border-hairline rounded-xl p-8 shadow-sm">
               <div class="flex flex-col gap-4">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Morteros especiales y estucos" class="w-full h-56 object-cover rounded-lg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamposter%C3%ADa_de_ladrillo%2C_Estaci%C3%B3n_de_Santa_Justa%2C_Sevilla%2C_Espa%C3%B1a%2C_2015.JPG" alt="Morteros especiales y estucos" class="w-full h-56 object-cover rounded-lg" data-fade-in loading="lazy">
                 <div class="flex items-center justify-between gap-3">
                   <h2 class="font-display text-[26px] font-bold text-ink">Morteros</h2>
                   <span class="font-mono text-[12px] text-terracotta font-semibold">Uso técnico</span>
@@ -181,7 +181,7 @@
 
             <article id="carpinteria" data-category="carpinteria" class="product-section flex flex-col justify-between gap-5 bg-paper border border-hairline rounded-xl p-8 shadow-sm">
               <div class="flex flex-col gap-4">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Casa_puerta_y_ventana_08.jpg" alt="Marcos, puertas y ventanas españolas de madera" class="w-full h-56 object-cover rounded-lg">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a8/Casa_puerta_y_ventana_08.jpg" alt="Marcos, puertas y ventanas españolas de madera" class="w-full h-56 object-cover rounded-lg" data-fade-in loading="lazy">
                 <div class="flex items-center justify-between gap-3">
                   <h2 class="font-display text-[26px] font-bold text-ink">Carpintería</h2>
                   <span class="font-mono text-[12px] text-terracotta font-semibold">Madera y mobiliario</span>
@@ -207,7 +207,7 @@
                 La comercialización se realiza mediante contratación y atención directa en nuestras oficinas comerciales de Pinar del Río, sin tienda virtual ni registro previo.
               </p>
             </div>
-            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-md">
+            <a href="contacto.html#contacto" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-terracotta text-paper text-[14px] font-semibold hover:bg-terracotta-hover transition-colors shrink-0 shadow-md btn-lift">
               <span>Solicitar información</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
             </a>
@@ -227,4 +227,5 @@
   <script src="static/js/catalogo.js"></script>
 
 
+<script src="static/js/scroll-animations.js"></script>
 </body></html>

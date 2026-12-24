@@ -36,6 +36,17 @@
   }
 }
 
+@keyframes fadeUpShort {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* Panel desplegable del menú móvil (controlado por navbar.js) */
 .mobile-panel {
   max-height: 0;
@@ -47,4 +58,78 @@
 .mobile-panel.open {
   max-height: 80vh;
   opacity: 1;
+}
+
+/* ===== Sistema de animaciones por scroll ===== */
+[data-scroll] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+[data-scroll].scroll-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delays escalonados cortos para tarjetas consecutivas */
+[data-scroll]:nth-child(2) { transition-delay: 0.1s; }
+[data-scroll]:nth-child(3) { transition-delay: 0.2s; }
+[data-scroll]:nth-child(4) { transition-delay: 0.3s; }
+[data-scroll]:nth-child(5) { transition-delay: 0.4s; }
+[data-scroll]:nth-child(6) { transition-delay: 0.5s; }
+
+/* ===== Fade-in de imágenes al cargar ===== */
+img[data-fade-in] {
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+
+img[data-fade-in].fade-in-visible {
+  opacity: 1;
+}
+
+/* ===== Levantamiento sutil en hover para tarjetas y botones ===== */
+.card-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(14, 36, 25, 0.12);
+}
+
+.btn-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-lift:active {
+  transform: translateY(-2px);
+}
+
+/* ===== Respeto a prefers-reduced-motion ===== */
+@media (prefers-reduced-motion: reduce) {
+  [data-scroll],
+  img[data-fade-in],
+  .card-lift,
+  .btn-lift,
+  [class*="animate-"] {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  [data-scroll].scroll-visible {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  img[data-fade-in].fade-in-visible {
+    opacity: 1 !important;
+  }
+
+  .mobile-panel {
+    transition: none !important;
+  }
 }
