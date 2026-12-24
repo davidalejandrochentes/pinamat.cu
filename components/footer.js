@@ -58,6 +58,26 @@
           <span>Copyright © 2026 — PINARMAT Pinar del Río</span>
           <span>Consulta informativa y contratación directa · Sin tienda virtual ni registro</span>
         </div>
+
+        <!-- Créditos de imágenes (Wikimedia Commons) -->
+        <div class="max-w-7xl mx-auto px-8 mt-10 pt-8 border-t border-paper/15">
+          <h4 class="font-display text-[13px] font-bold text-paper/90 mb-4">Créditos de imágenes</h4>
+          <p class="text-[11px] text-paper/60 leading-relaxed max-w-4xl">
+            Imágenes obtenidas de <a href="https://commons.wikimedia.org" class="text-terracotta hover:text-pine-bright transition-colors">Wikimedia Commons</a>, usadas conforme a sus licencias libres:
+          </p>
+          <ul class="flex flex-wrap gap-6 mt-3 text-[10px] text-paper/50 leading-relaxed">
+            <li>Cantera de áridos — <a href="https://commons.wikimedia.org/wiki/File:Cantera_de_aridos_bariay_holguin_cuba.jpg" class="hover:text-terracotta transition-colors">Irám René GD</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="hover:text-terracotta transition-colors">CC BY-SA 4.0</a></li>
+            <li>Áridos clasificados — <a href="https://commons.wikimedia.org/wiki/File:Gravel_03375C.JPG" class="hover:text-terracotta transition-colors">Emadrazo</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="hover:text-terracotta transition-colors">CC BY-SA 4.0</a></li>
+            <li>Mampostería de ladrillo — <a href="https://commons.wikimedia.org/wiki/File:Mamposter%C3%ADa_de_ladrillo,_Estaci%C3%B3n_de_Santa_Justa,_Sevilla,_Espa%C3%B1a,_2015.JPG" class="hover:text-terracotta transition-colors">Benjamín Núñez González</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="hover:text-terracotta transition-colors">CC BY-SA 4.0</a></li>
+            <li>Baldosas hidráulicas — <a href="https://commons.wikimedia.org/wiki/File:Baldosas_hidr%C3%A1ulicas_en_ba%C3%B1os_01.jpg" class="hover:text-terracotta transition-colors">NaturalFloor</a> · <a href="https://creativecommons.org/licenses/by/4.0/" class="hover:text-terracotta transition-colors">CC BY 4.0</a></li>
+            <li>Terrazo — <a href="https://commons.wikimedia.org/wiki/File:Terrazzo-normal.jpg" class="hover:text-terracotta transition-colors">Roll-Stone</a> · Dominio público</li>
+            <li>Puertas y ventanas — <a href="https://commons.wikimedia.org/wiki/File:Casa_puerta_y_ventana_08.jpg" class="hover:text-terracotta transition-colors">Schumi4ever</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="hover:text-terracotta transition-colors">CC BY-SA 4.0</a></li>
+            <li>Maquinaria pesada — <a href="https://commons.wikimedia.org/wiki/File:Excavadora.jpg" class="hover:text-terracotta transition-colors">Rjcastillo</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" class="hover:text-terracotta transition-colors">CC BY-SA 3.0</a></li>
+            <li>Planta industrial de cemento — <a href="https://commons.wikimedia.org/wiki/File:F%C3%A1brica_de_cemento_Viacha_SOBOCE.jpg" class="hover:text-terracotta transition-colors">Caleidoscopic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="hover:text-terracotta transition-colors">CC BY-SA 4.0</a></li>
+            <li>Sacos de cemento/mortero — <a href="https://commons.wikimedia.org/wiki/File:Cement_bags.jpg" class="hover:text-terracotta transition-colors">StaraBlazkova</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" class="hover:text-terracotta transition-colors">CC BY-SA 3.0</a></li>
+            <li>Camión de carga — <a href="https://commons.wikimedia.org/wiki/File:Volvo_truck,_construction_material_transport.jpg" class="hover:text-terracotta transition-colors">High Contrast</a> · <a href="https://creativecommons.org/licenses/by/3.0/de/" class="hover:text-terracotta transition-colors">CC BY 3.0 DE</a></li>
+          </ul>
+        </div>
       </footer>
     `;
 
